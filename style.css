@@ -1,0 +1,35 @@
+/* 1. STYLES FOR THE 'box' CLASS */
+/* The period (.) indicates that we are selecting a CLASS */
+h1{
+    color: white;
+    text-align: center;
+    font-family: arial;
+}
+body{
+    background-color: black;
+}
+
+.box {
+    /* Basic, shared styles */
+    border: 2px solid darkblue;
+    background-color: rgb(76, 132, 9);
+    margin: 10px;        /* Spacing outside the box */
+    padding: 15px;       /* Spacing inside the box */
+    color: rgb(240, 234, 229);
+}
+
+/* 2. STYLES FOR THE 'extra-padding' CLASS */
+/* This class only changes one property: padding */
+.extra-padding {
+    padding: 30px; /* Overwrites the 15px padding from the 'box' class */
+    background-color: rgb(20, 3, 47); /* Overrides background color as well */
+}
+
+.my{
+    font: arial;
+    background-color: rgb(144, 204, 247);
+    color: white;
+    margin: 10px;
+    PADDINg: 15px;
+    padding: 15px;
+}
